@@ -1,0 +1,16 @@
+<?php
+// Set the content type to JSON
+header('Content-Type: application/json');
+
+// Create an array with user profile data
+$user = array(
+    "id" => 1,
+    "name" => "Erickson",
+    "age" => 26,
+    "email" => "erickson@yahoo.com",
+    "status" => "active"
+);
+
+// Output the array as a JSON response
+echo json_encode($user);
+?>
